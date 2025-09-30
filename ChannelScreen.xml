@@ -1,0 +1,48 @@
+
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="ChannelScreen" extends="Scene">
+
+    <script type="text/brightscript" uri="pkg:/components/ChannelScreen.brs" />
+
+    <children>
+        <Label
+            id="loadingLabel"
+            text="Carregando canais..."
+            horizAlign="center"
+            vertAlign="center"
+            width="1280"
+            height="720"
+            color="0xFFFFFFFF"
+            font="LargeBoldSystemFont"
+        />
+
+        <PosterGrid
+            id="channelGrid"
+            translation="[50, 50]"
+            numColumns="5"
+            numRows="3"
+            itemSpacing="[20, 20]"
+            itemSize="[200, 150]"
+            focusX="0"
+            focusY="0"
+            horizFocusAnimationStyle="fixedFocus"
+            vertFocusAnimationStyle="fixedFocus"
+            visible="false"
+        />
+
+        <Label
+            id="errorLabel"
+            text="Erro ao carregar canais. Verifique a conexão ou o backend."
+            horizAlign="center"
+            vertAlign="center"
+            width="1280"
+            height="720"
+            color="0xFF0000FF"
+            font="LargeBoldSystemFont"
+            visible="false"
+        />
+    </children>
+
+</component>
+
